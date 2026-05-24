@@ -1,0 +1,167 @@
+2026-05-23 10:14:22.581 | Startup     | RecordId=-              | Data file created.
+2026-05-23 10:14:22.588 | Startup     | RecordId=-              | Application started. DataDir=C:\Users\SheenaAlfornon\source\repos\ClinicAppointmentSystem\ClinicAppointmentSystem\bin\Debug\net10.0\data
+2026-05-23 10:14:41.142 | Read        | RecordId=-              | User viewed all active records.
+2026-05-23 10:14:41.143 | Read        | RecordId=-              | Loaded 0 records from disk. Malformed lines skipped: 0.
+2026-05-23 10:16:23.252 | Read        | RecordId=-              | User viewed all active records.
+2026-05-23 10:16:23.253 | Read        | RecordId=-              | Loaded 0 records from disk. Malformed lines skipped: 0.
+2026-05-23 10:28:46.352 | Startup     | RecordId=-              | Existing data file found.
+2026-05-23 10:28:46.364 | Startup     | RecordId=-              | Application started. DataDir=C:\Users\SheenaAlfornon\source\repos\ClinicAppointmentSystem\ClinicAppointmentSystem\bin\Debug\net10.0\data
+2026-05-23 10:29:04.062 | Startup     | RecordId=-              | Existing data file found.
+2026-05-23 10:29:04.070 | Startup     | RecordId=-              | Application started. DataDir=C:\Users\SheenaAlfornon\source\repos\ClinicAppointmentSystem\ClinicAppointmentSystem\bin\Debug\net10.0\data
+2026-05-23 10:30:12.173 | Startup     | RecordId=-              | Existing data file found.
+2026-05-23 10:30:12.185 | Startup     | RecordId=-              | Application started. DataDir=C:\Users\SheenaAlfornon\source\repos\ClinicAppointmentSystem\ClinicAppointmentSystem\bin\Debug\net10.0\data
+2026-05-23 10:30:32.667 | Startup     | RecordId=-              | Existing data file found.
+2026-05-23 10:30:32.676 | Startup     | RecordId=-              | Application started. DataDir=C:\Users\SheenaAlfornon\source\repos\ClinicAppointmentSystem\ClinicAppointmentSystem\bin\Debug\net10.0\data
+2026-05-23 10:32:27.608 | Startup     | RecordId=-              | Existing data file found.
+2026-05-23 10:32:27.620 | Startup     | RecordId=-              | Application started. DataDir=C:\Users\SheenaAlfornon\source\repos\ClinicAppointmentSystem\ClinicAppointmentSystem\bin\Debug\net10.0\data
+2026-05-23 10:33:17.948 | Startup     | RecordId=-              | Existing data file found.
+2026-05-23 10:33:17.959 | Startup     | RecordId=-              | Application started. DataDir=C:\Users\SheenaAlfornon\source\repos\ClinicAppointmentSystem\ClinicAppointmentSystem\bin\Debug\net10.0\data
+2026-05-23 10:33:25.358 | Startup     | RecordId=-              | Existing data file found.
+2026-05-23 10:33:25.366 | Startup     | RecordId=-              | Application started. DataDir=C:\Users\SheenaAlfornon\source\repos\ClinicAppointmentSystem\ClinicAppointmentSystem\bin\Debug\net10.0\data
+2026-05-23 10:34:07.624 | Startup     | RecordId=-              | Existing data file found.
+2026-05-23 10:34:07.632 | Startup     | RecordId=-              | Application started. DataDir=C:\Users\SheenaAlfornon\source\repos\ClinicAppointmentSystem\ClinicAppointmentSystem\bin\Debug\net10.0\data
+2026-05-23 10:34:23.681 | Shutdown    | RecordId=-              | User exited application.
+2026-05-23 10:35:05.247 | Startup     | RecordId=-              | Existing data file found.
+2026-05-23 10:35:05.254 | Startup     | RecordId=-              | Application started. DataDir=C:\Users\SheenaAlfornon\source\repos\ClinicAppointmentSystem\ClinicAppointmentSystem\bin\Debug\net10.0\data
+2026-05-23 10:51:56.063 | Startup     | RecordId=-              | Existing data file found.
+2026-05-23 10:51:56.071 | Startup     | RecordId=-              | Application started. DataDir=C:\Users\SheenaAlfornon\source\repos\ClinicAppointmentSystem - Copy\ClinicAppointmentSystem\bin\Debug\net10.0\data
+2026-05-23 10:52:47.124 | Startup     | RecordId=-              | Existing data file found.
+2026-05-23 10:52:47.140 | Startup     | RecordId=-              | Application started. DataDir=C:\Users\SheenaAlfornon\source\repos\ClinicAppointmentSystem - Copy\ClinicAppointmentSystem\bin\Debug\net10.0\data
+2026-05-23 10:53:30.439 | Startup     | RecordId=-              | Existing data file found.
+2026-05-23 10:53:30.446 | Startup     | RecordId=-              | Application started. DataDir=C:\Users\SheenaAlfornon\source\repos\ClinicAppointmentSystem - Copy\ClinicAppointmentSystem\bin\Debug\net10.0\data
+2026-05-23 10:53:35.564 | Shutdown    | RecordId=-              | User exited application.
+2026-05-23 10:53:40.659 | Startup     | RecordId=-              | Existing data file found.
+2026-05-23 10:53:40.666 | Startup     | RecordId=-              | Application started. DataDir=C:\Users\SheenaAlfornon\source\repos\ClinicAppointmentSystem - Copy\ClinicAppointmentSystem\bin\Debug\net10.0\data
+2026-05-23 10:53:43.396 | Read        | RecordId=-              | User viewed audit log.
+2026-05-23 10:54:11.715 | Read        | RecordId=-              | User viewed all active records.
+2026-05-23 10:54:11.722 | Read        | RecordId=-              | Loaded 0 records from disk. Malformed lines skipped: 0.
+2026-05-23 10:54:59.508 | Read        | RecordId=-              | Loaded 0 records from disk. Malformed lines skipped: 0.
+2026-05-23 10:54:59.525 | Add         | RecordId=APPT-20260523-0001 | Patient='Sheena Alfornon' Doctor='Dr. Felenor Charcos' Date=2026-05-24 10:30 Status=Scheduled
+2026-05-23 10:55:06.915 | Read        | RecordId=-              | User viewed all active records.
+2026-05-23 10:55:06.916 | Read        | RecordId=-              | Loaded 1 records from disk. Malformed lines skipped: 0.
+2026-05-23 10:56:21.724 | Read        | RecordId=-              | Loaded 1 records from disk. Malformed lines skipped: 0.
+2026-05-23 10:56:28.652 | Read        | RecordId=-              | Loaded 1 records from disk. Malformed lines skipped: 0.
+2026-05-23 10:56:28.654 | HardDelete  | RecordId=APPT-20260523-0001 | Permanently deleted.
+2026-05-23 10:56:33.019 | Read        | RecordId=-              | User viewed all active records.
+2026-05-23 10:56:33.020 | Read        | RecordId=-              | Loaded 0 records from disk. Malformed lines skipped: 0.
+2026-05-23 10:56:36.139 | Read        | RecordId=-              | User viewed audit log.
+2026-05-23 11:05:33.145 | Read        | RecordId=-              | Loaded 0 records from disk. Malformed lines skipped: 0.
+2026-05-23 11:05:33.148 | Add         | RecordId=APPT-20260523-0001 | Patient='Sheena Mae B. Alfornon' Doctor='Dr. Charcos' Date=2026-05-25 08:25 Status=Scheduled
+2026-05-23 11:09:29.366 | Startup     | RecordId=-              | Existing data file found.
+2026-05-23 11:09:29.376 | Startup     | RecordId=-              | Application started. DataDir=C:\Users\SheenaAlfornon\source\repos\ClinicAppointmentSystem - Copy\ClinicAppointmentSystem\bin\Debug\net10.0\data
+2026-05-23 11:10:47.413 | Startup     | RecordId=-              | Existing data file found.
+2026-05-23 11:10:47.421 | Startup     | RecordId=-              | Application started. DataDir=C:\Users\SheenaAlfornon\source\repos\ClinicAppointmentSystem - Copy\ClinicAppointmentSystem\bin\Debug\net10.0\data
+2026-05-23 11:11:33.296 | Read        | RecordId=-              | User viewed all active records.
+2026-05-23 11:11:33.304 | Read        | RecordId=-              | Loaded 1 records from disk. Malformed lines skipped: 0.
+2026-05-23 11:12:06.272 | Read        | RecordId=-              | Loaded 1 records from disk. Malformed lines skipped: 0.
+2026-05-23 11:12:10.199 | Read        | RecordId=-              | Loaded 1 records from disk. Malformed lines skipped: 0.
+2026-05-23 11:12:10.202 | SoftDelete  | RecordId=APPT-20260523-0001 | Soft-deleted.
+2026-05-23 11:12:14.568 | Read        | RecordId=-              | User viewed all active records.
+2026-05-23 11:12:14.569 | Read        | RecordId=-              | Loaded 1 records from disk. Malformed lines skipped: 0.
+2026-05-23 11:13:21.951 | Read        | RecordId=-              | Loaded 1 records from disk. Malformed lines skipped: 0.
+2026-05-23 11:13:25.743 | Read        | RecordId=-              | Loaded 1 records from disk. Malformed lines skipped: 0.
+2026-05-23 11:13:25.745 | Restore     | RecordId=APPT-20260523-0001 | Record restored.
+2026-05-23 11:13:28.823 | Read        | RecordId=-              | User viewed all active records.
+2026-05-23 11:13:28.823 | Read        | RecordId=-              | Loaded 1 records from disk. Malformed lines skipped: 0.
+2026-05-23 11:13:38.727 | Read        | RecordId=-              | Loaded 1 records from disk. Malformed lines skipped: 0.
+2026-05-23 11:13:48.855 | Read        | RecordId=-              | Loaded 1 records from disk. Malformed lines skipped: 0.
+2026-05-23 11:13:48.857 | HardDelete  | RecordId=APPT-20260523-0001 | Permanently deleted.
+2026-05-23 11:14:49.510 | Read        | RecordId=-              | Loaded 0 records from disk. Malformed lines skipped: 0.
+2026-05-23 11:14:49.514 | Report      | RecordId=-              | Summary report generated: C:\Users\SheenaAlfornon\source\repos\ClinicAppointmentSystem - Copy\ClinicAppointmentSystem\bin\Debug\net10.0\data\reports\report_summary_20260523_111449.txt
+2026-05-23 11:16:55.966 | Read        | RecordId=-              | User viewed all active records.
+2026-05-23 11:16:55.967 | Read        | RecordId=-              | Loaded 0 records from disk. Malformed lines skipped: 0.
+2026-05-23 11:17:00.918 | Shutdown    | RecordId=-              | User exited application.
+2026-05-23 11:17:21.553 | Startup     | RecordId=-              | Existing data file found.
+2026-05-23 11:17:21.560 | Startup     | RecordId=-              | Application started. DataDir=C:\Users\SheenaAlfornon\source\repos\ClinicAppointmentSystem - Copy\ClinicAppointmentSystem\bin\Debug\net10.0\data
+2026-05-23 11:22:40.368 | Startup     | RecordId=-              | Existing data file found.
+2026-05-23 11:22:40.375 | Startup     | RecordId=-              | Application started. DataDir=C:\Users\SheenaAlfornon\source\repos\ClinicAppointmentSystem - Copy\ClinicAppointmentSystem\bin\Debug\net10.0\data
+2026-05-23 11:23:26.526 | Startup     | RecordId=-              | Existing data file found.
+2026-05-23 11:23:26.534 | Startup     | RecordId=-              | Application started. DataDir=C:\Users\SheenaAlfornon\source\repos\ClinicAppointmentSystem - Copy\ClinicAppointmentSystem\bin\Debug\net10.0\data
+2026-05-23 11:23:59.016 | Startup     | RecordId=-              | Existing data file found.
+2026-05-23 11:23:59.026 | Startup     | RecordId=-              | Application started. DataDir=C:\Users\SheenaAlfornon\source\repos\ClinicAppointmentSystem - Copy\ClinicAppointmentSystem\bin\Debug\net10.0\data
+2026-05-23 11:25:53.088 | Startup     | RecordId=-              | Existing data file found.
+2026-05-23 11:25:53.095 | Startup     | RecordId=-              | Application started. DataDir=C:\Users\SheenaAlfornon\source\repos\ClinicAppointmentSystem - Copy\ClinicAppointmentSystem\bin\Debug\net10.0\data
+2026-05-23 11:26:22.003 | Startup     | RecordId=-              | Existing data file found.
+2026-05-23 11:26:22.010 | Startup     | RecordId=-              | Application started. DataDir=C:\Users\SheenaAlfornon\source\repos\ClinicAppointmentSystem - Copy\ClinicAppointmentSystem\bin\Debug\net10.0\data
+2026-05-23 11:27:51.263 | Startup     | RecordId=-              | Existing data file found.
+2026-05-23 11:27:51.270 | Startup     | RecordId=-              | Application started. DataDir=C:\Users\SheenaAlfornon\source\repos\ClinicAppointmentSystem - Copy\ClinicAppointmentSystem\bin\Debug\net10.0\data
+2026-05-23 11:27:56.429 | Read        | RecordId=-              | User viewed all active records.
+2026-05-23 11:27:56.430 | Read        | RecordId=-              | Loaded 0 records from disk. Malformed lines skipped: 0.
+2026-05-23 11:28:11.764 | Read        | RecordId=-              | Loaded 0 records from disk. Malformed lines skipped: 0.
+2026-05-23 11:28:11.765 | Search      | RecordId=-              | Search: PatientName contains 'sheena' → 0 results.
+2026-05-23 11:28:21.587 | Read        | RecordId=-              | User viewed all active records.
+2026-05-23 11:28:21.588 | Read        | RecordId=-              | Loaded 0 records from disk. Malformed lines skipped: 0.
+2026-05-23 11:28:50.571 | Read        | RecordId=-              | Loaded 0 records from disk. Malformed lines skipped: 0.
+2026-05-23 11:28:50.587 | Add         | RecordId=APPT-20260523-0001 | Patient='Sheena' Doctor='Charcos' Date=2026-05-28 10:30 Status=Scheduled
+2026-05-23 11:29:38.644 | Read        | RecordId=-              | Loaded 1 records from disk. Malformed lines skipped: 0.
+2026-05-23 11:29:38.645 | Add         | RecordId=APPT-20260523-0002 | Patient='Ladymae' Doctor='Birao' Date=2026-06-15 08:30 Status=Scheduled
+2026-05-23 11:29:40.155 | Read        | RecordId=-              | User viewed all active records.
+2026-05-23 11:29:40.156 | Read        | RecordId=-              | Loaded 2 records from disk. Malformed lines skipped: 0.
+2026-05-23 11:30:52.249 | Startup     | RecordId=-              | Existing data file found.
+2026-05-23 11:30:52.259 | Startup     | RecordId=-              | Application started. DataDir=C:\Users\SheenaAlfornon\source\repos\ClinicAppointmentSystem - Copy\ClinicAppointmentSystem\bin\Debug\net10.0\data
+2026-05-23 11:30:53.980 | Read        | RecordId=-              | User viewed all active records.
+2026-05-23 11:30:54.004 | Read        | RecordId=-              | Loaded 2 records from disk. Malformed lines skipped: 0.
+2026-05-23 11:31:05.275 | Read        | RecordId=-              | Loaded 2 records from disk. Malformed lines skipped: 0.
+2026-05-23 11:31:05.280 | Report      | RecordId=-              | Summary report generated: C:\Users\SheenaAlfornon\source\repos\ClinicAppointmentSystem - Copy\ClinicAppointmentSystem\bin\Debug\net10.0\data\reports\report_summary_20260523_113105.txt
+2026-05-23 11:31:56.995 | Read        | RecordId=-              | Loaded 2 records from disk. Malformed lines skipped: 0.
+2026-05-23 11:31:56.998 | Report      | RecordId=-              | Doctor workload report generated: C:\Users\SheenaAlfornon\source\repos\ClinicAppointmentSystem - Copy\ClinicAppointmentSystem\bin\Debug\net10.0\data\reports\report_doctor_workload_20260523_113156.txt
+2026-05-23 11:47:49.093 | Startup     | RecordId=-              | Existing data file found.
+2026-05-23 11:47:49.102 | Startup     | RecordId=-              | Application started. DataDir=C:\Users\SheenaAlfornon\source\repos\ClinicAppointmentSystem - Copy\ClinicAppointmentSystem\bin\Debug\net10.0\data
+2026-05-23 12:08:27.743 | Startup     | RecordId=-              | Existing data file found.
+2026-05-23 12:08:27.751 | Startup     | RecordId=-              | Application started. DataDir=C:\Users\SheenaAlfornon\source\repos\ClinicAppointmentSystem - Copy\ClinicAppointmentSystem\bin\Debug\net10.0\data
+2026-05-23 12:08:57.851 | Startup     | RecordId=-              | Existing data file found.
+2026-05-23 12:08:57.858 | Startup     | RecordId=-              | Application started. DataDir=C:\Users\SheenaAlfornon\source\repos\ClinicAppointmentSystem - Copy\ClinicAppointmentSystem\bin\Debug\net10.0\data
+2026-05-23 12:09:12.903 | Startup     | RecordId=-              | Existing data file found.
+2026-05-23 12:09:12.918 | Startup     | RecordId=-              | Application started. DataDir=C:\Users\SheenaAlfornon\source\repos\ClinicAppointmentSystem - Copy\ClinicAppointmentSystem\bin\Debug\net10.0\data
+2026-05-24 11:13:55.682 | Startup     | RecordId=-              | Existing data file found.
+2026-05-24 11:13:55.693 | Startup     | RecordId=-              | Application started. DataDir=C:\Users\SheenaAlfornon\source\repos\ClinicAppointmentSystem - Copy\ClinicAppointmentSystem\bin\Debug\net10.0\data
+2026-05-24 11:14:00.580 | Startup     | RecordId=-              | Existing data file found.
+2026-05-24 11:14:00.587 | Startup     | RecordId=-              | Application started. DataDir=C:\Users\SheenaAlfornon\source\repos\ClinicAppointmentSystem - Copy\ClinicAppointmentSystem\bin\Debug\net10.0\data
+2026-05-24 11:14:10.969 | Read        | RecordId=-              | User viewed all active records.
+2026-05-24 11:14:11.006 | Read        | RecordId=-              | Loaded 2 records from disk. Malformed lines skipped: 0.
+2026-05-24 11:17:45.821 | Startup     | RecordId=-              | Existing data file found.
+2026-05-24 11:17:45.829 | Startup     | RecordId=-              | Application started. DataDir=C:\Users\SheenaAlfornon\source\repos\ClinicAppointmentSystem - Copy\ClinicAppointmentSystem\bin\Debug\net10.0\data
+2026-05-24 11:18:35.154 | Startup     | RecordId=-              | Existing data file found.
+2026-05-24 11:18:35.162 | Startup     | RecordId=-              | Application started. DataDir=C:\Users\SheenaAlfornon\source\repos\ClinicAppointmentSystem - Copy\ClinicAppointmentSystem\bin\Debug\net10.0\data
+2026-05-24 11:19:12.679 | Read        | RecordId=-              | Loaded 2 records from disk. Malformed lines skipped: 0.
+2026-05-24 11:19:12.691 | Add         | RecordId=APPT-20260524-0001 | Patient='Maristel' Doctor='Cabiles' Date=2026-06-06 13:10 Status=Scheduled
+2026-05-24 11:19:20.639 | Read        | RecordId=-              | User viewed all active records.
+2026-05-24 11:19:20.640 | Read        | RecordId=-              | Loaded 3 records from disk. Malformed lines skipped: 0.
+2026-05-24 11:19:35.711 | Read        | RecordId=-              | Loaded 3 records from disk. Malformed lines skipped: 0.
+2026-05-24 11:19:35.711 | Search      | RecordId=-              | Search: PatientName contains 'sheena' → 1 results.
+2026-05-24 11:19:56.255 | Read        | RecordId=-              | Loaded 3 records from disk. Malformed lines skipped: 0.
+2026-05-24 11:20:09.415 | Read        | RecordId=-              | Loaded 3 records from disk. Malformed lines skipped: 0.
+2026-05-24 11:20:09.417 | Update      | RecordId=APPT-20260523-0001 | Patient='Sheena Alfornon' Status=Scheduled
+2026-05-24 11:20:12.494 | Read        | RecordId=-              | User viewed all active records.
+2026-05-24 11:20:12.495 | Read        | RecordId=-              | Loaded 3 records from disk. Malformed lines skipped: 0.
+2026-05-24 11:20:26.487 | Read        | RecordId=-              | Loaded 3 records from disk. Malformed lines skipped: 0.
+2026-05-24 11:20:41.487 | Read        | RecordId=-              | Loaded 3 records from disk. Malformed lines skipped: 0.
+2026-05-24 11:20:41.489 | Update      | RecordId=APPT-20260524-0001 | Patient='Maristel Alfornon' Status=Scheduled
+2026-05-24 11:20:44.318 | Read        | RecordId=-              | User viewed all active records.
+2026-05-24 11:20:44.319 | Read        | RecordId=-              | Loaded 3 records from disk. Malformed lines skipped: 0.
+2026-05-24 11:20:58.942 | Read        | RecordId=-              | Loaded 3 records from disk. Malformed lines skipped: 0.
+2026-05-24 11:21:06.998 | Read        | RecordId=-              | Loaded 3 records from disk. Malformed lines skipped: 0.
+2026-05-24 11:21:07.001 | Update      | RecordId=APPT-20260523-0002 | Patient='Ladymae Alfornon' Status=Scheduled
+2026-05-24 11:21:08.046 | Read        | RecordId=-              | User viewed all active records.
+2026-05-24 11:21:08.047 | Read        | RecordId=-              | Loaded 3 records from disk. Malformed lines skipped: 0.
+2026-05-24 11:21:17.223 | Read        | RecordId=-              | User viewed audit log.
+2026-05-24 11:21:46.502 | Shutdown    | RecordId=-              | User exited application.
+2026-05-24 11:23:09.728 | Startup     | RecordId=-              | Existing data file found.
+2026-05-24 11:23:09.738 | Startup     | RecordId=-              | Application started. DataDir=C:\Users\SheenaAlfornon\source\repos\ClinicAppointmentSystem - Copy\ClinicAppointmentSystem\bin\Debug\net10.0\data
+2026-05-24 12:13:34.620 | Startup     | RecordId=-              | Existing data file found.
+2026-05-24 12:13:34.628 | Startup     | RecordId=-              | Application started. DataDir=C:\Users\SheenaAlfornon\source\repos\ClinicAppointmentSystem\ClinicAppointmentSystem\bin\Debug\net10.0\data
+2026-05-24 12:13:37.357 | Read        | RecordId=-              | User viewed all active records.
+2026-05-24 12:13:37.382 | Read        | RecordId=-              | Loaded 3 records from disk. Malformed lines skipped: 0.
+2026-05-24 12:13:47.686 | Startup     | RecordId=-              | Existing data file found.
+2026-05-24 12:13:47.694 | Startup     | RecordId=-              | Application started. DataDir=C:\Users\SheenaAlfornon\source\repos\ClinicAppointmentSystem\ClinicAppointmentSystem\bin\Debug\net10.0\data
+2026-05-24 12:13:50.438 | Read        | RecordId=-              | User viewed all active records.
+2026-05-24 12:13:50.463 | Read        | RecordId=-              | Loaded 3 records from disk. Malformed lines skipped: 0.
+2026-05-24 12:14:15.500 | Startup     | RecordId=-              | Existing data file found.
+2026-05-24 12:14:15.508 | Startup     | RecordId=-              | Application started. DataDir=C:\Users\SheenaAlfornon\source\repos\ClinicAppointmentSystem\ClinicAppointmentSystem\bin\Debug\net10.0\data
+2026-05-24 12:14:30.436 | Read        | RecordId=-              | Loaded 3 records from disk. Malformed lines skipped: 0.
+2026-05-24 12:14:37.412 | Read        | RecordId=-              | Loaded 3 records from disk. Malformed lines skipped: 0.
+2026-05-24 12:14:37.415 | Update      | RecordId=APPT-20260523-0002 | Patient='Ladymae Alfornon' Status=Scheduled
+2026-05-24 12:14:38.596 | Read        | RecordId=-              | User viewed all active records.
+2026-05-24 12:14:38.597 | Read        | RecordId=-              | Loaded 3 records from disk. Malformed lines skipped: 0.
+2026-05-24 12:14:48.429 | Startup     | RecordId=-              | Existing data file found.
+2026-05-24 12:14:48.437 | Startup     | RecordId=-              | Application started. DataDir=C:\Users\SheenaAlfornon\source\repos\ClinicAppointmentSystem\ClinicAppointmentSystem\bin\Debug\net10.0\data
