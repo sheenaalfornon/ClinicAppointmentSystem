@@ -165,3 +165,9 @@
 2026-05-24 12:14:38.597 | Read        | RecordId=-              | Loaded 3 records from disk. Malformed lines skipped: 0.
 2026-05-24 12:14:48.429 | Startup     | RecordId=-              | Existing data file found.
 2026-05-24 12:14:48.437 | Startup     | RecordId=-              | Application started. DataDir=C:\Users\SheenaAlfornon\source\repos\ClinicAppointmentSystem\ClinicAppointmentSystem\bin\Debug\net10.0\data
+2026-05-24 12:23:26.450 | Startup     | RecordId=-              | Existing data file found.
+2026-05-24 12:23:26.459 | Startup     | RecordId=-              | Application started. DataDir=C:\Users\SheenaAlfornon\source\repos\ClinicAppointmentSystem\ClinicAppointmentSystem\bin\Debug\net10.0\data
+2026-05-24 12:29:19.853 | Startup     | RecordId=-              | Existing data file found.
+2026-05-24 12:29:19.867 | Startup     | RecordId=-              | Application started. DataDir=C:\Users\SheenaAlfornon\source\repos\ClinicAppointmentSystem\ClinicAppointmentSystem\bin\Debug\net10.0\data
+2026-05-24 12:29:21.506 | Read        | RecordId=-              | User viewed all active records.
+2026-05-24 12:29:21.533 | Read        | RecordId=-              | Loaded 3 records from disk. Malformed lines skipped: 0.

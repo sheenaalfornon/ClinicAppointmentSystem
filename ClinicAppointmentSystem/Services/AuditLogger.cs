@@ -27,23 +27,18 @@ namespace ClinicAppointmentSystem.Services
             _logPath = logPath;
         }
 
-        // ── Public API ────────────────────────────────────────────────────────
-
-        // Logs any action with optional detail text.
         public void Log(AuditAction action, string detail = "", string recordId = "")
         {
             string entry = BuildEntry(action, detail, recordId);
             WriteEntry(entry);
         }
 
-        // Convenience: log an error with optional exception.
         public void LogError(string message, Exception? ex = null)
         {
             string detail = ex == null ? message : $"{message} | Exception: {ex.GetType().Name}: {ex.Message}";
             Log(AuditAction.Error, detail);
         }
 
-        // Returns last N lines of the audit log for display.
         public List<string> GetRecentEntries(int count = 50)
         {
             try

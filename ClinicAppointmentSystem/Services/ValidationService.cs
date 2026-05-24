@@ -6,9 +6,7 @@ namespace ClinicAppointmentSystem.Services
 {
     public static class ValidationService
     {
-        // ── Field-level validators ────────────────────────────────────────────
-
-        /// <summary>Validates a non-blank name field.</summary>
+        // This validates a non-blank name field.
         public static (bool ok, string error) ValidateName(string value, string fieldName)
         {
             if (string.IsNullOrWhiteSpace(value))
@@ -20,7 +18,7 @@ namespace ClinicAppointmentSystem.Services
             if (value.Length > 100)
                 return (false, $"{fieldName} must not exceed 100 characters.");
 
-            // Allow letters, spaces, hyphens, apostrophes, dots
+            // This allows letters, spaces, hyphens, apostrophes, dots.
             foreach (char c in value.Trim())
             {
                 if (!char.IsLetter(c) && c != ' ' && c != '-' && c != '\'' && c != '.')
@@ -30,7 +28,7 @@ namespace ClinicAppointmentSystem.Services
             return (true, string.Empty);
         }
 
-        /// <summary>Validates the appointment date/time string.</summary>
+        // This validates the appointment date/time string.
         public static (bool ok, string error, DateTime parsed) ValidateAppointmentDate(string value)
         {
             if (string.IsNullOrWhiteSpace(value))
@@ -48,7 +46,7 @@ namespace ClinicAppointmentSystem.Services
             return (true, string.Empty, dt);
         }
 
-        /// <summary>Validates a free-text reason field.</summary>
+        // This validates a free-text reason field.
         public static (bool ok, string error) ValidateReason(string value)
         {
             if (string.IsNullOrWhiteSpace(value))
@@ -63,7 +61,7 @@ namespace ClinicAppointmentSystem.Services
             return (true, string.Empty);
         }
 
-        /// <summary>Validates status against the allowed enum.</summary>
+        // This validates status against the allowed enum.
         public static (bool ok, string error) ValidateStatus(string value)
         {
             if (!AppointmentStatus.All.Contains(value, StringComparer.OrdinalIgnoreCase))
@@ -74,7 +72,7 @@ namespace ClinicAppointmentSystem.Services
             return (true, string.Empty);
         }
 
-        /// <summary>Validates a full ClinicAppointment object.</summary>
+        // This validates a full ClinicAppointment object.
         public static List<string> ValidateRecord(ClinicAppointment appt)
         {
             var errors = new List<string>();

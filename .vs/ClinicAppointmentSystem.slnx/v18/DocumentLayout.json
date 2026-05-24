@@ -3,12 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\SheenaAlfornon\\source\\repos\\ClinicAppointmentSystem\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{06B05093-47A9-B118-403A-E8D106498DCA}|ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj|c:\\users\\sheenaalfornon\\source\\repos\\clinicappointmentsystem\\clinicappointmentsystem\\models\\clinicappointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{06B05093-47A9-B118-403A-E8D106498DCA}|ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj|solutionrelative:clinicappointmentsystem\\models\\clinicappointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{06B05093-47A9-B118-403A-E8D106498DCA}|ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj|c:\\users\\sheenaalfornon\\source\\repos\\clinicappointmentsystem\\clinicappointmentsystem\\services\\auditlogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06B05093-47A9-B118-403A-E8D106498DCA}|ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj|solutionrelative:clinicappointmentsystem\\services\\auditlogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{06B05093-47A9-B118-403A-E8D106498DCA}|ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj|c:\\users\\sheenaalfornon\\source\\repos\\clinicappointmentsystem\\clinicappointmentsystem\\controllers\\menucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{06B05093-47A9-B118-403A-E8D106498DCA}|ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj|solutionrelative:clinicappointmentsystem\\controllers\\menucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06B05093-47A9-B118-403A-E8D106498DCA}|ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj|c:\\users\\sheenaalfornon\\source\\repos\\clinicappointmentsystem\\clinicappointmentsystem\\models\\clinicappointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06B05093-47A9-B118-403A-E8D106498DCA}|ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj|solutionrelative:clinicappointmentsystem\\models\\clinicappointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{06B05093-47A9-B118-403A-E8D106498DCA}|ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj|c:\\users\\sheenaalfornon\\source\\repos\\clinicappointmentsystem\\clinicappointmentsystem\\services\\validationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -17,10 +21,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{06B05093-47A9-B118-403A-E8D106498DCA}|ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj|c:\\users\\sheenaalfornon\\source\\repos\\clinicappointmentsystem\\clinicappointmentsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{06B05093-47A9-B118-403A-E8D106498DCA}|ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj|solutionrelative:clinicappointmentsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{06B05093-47A9-B118-403A-E8D106498DCA}|ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj|c:\\users\\sheenaalfornon\\source\\repos\\clinicappointmentsystem\\clinicappointmentsystem\\services\\auditlogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{06B05093-47A9-B118-403A-E8D106498DCA}|ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj|solutionrelative:clinicappointmentsystem\\services\\auditlogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{06B05093-47A9-B118-403A-E8D106498DCA}|ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj|c:\\users\\sheenaalfornon\\source\\repos\\clinicappointmentsystem\\clinicappointmentsystem\\services\\filerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -38,7 +38,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
@@ -63,8 +63,7 @@
               "RelativeToolTip": "ClinicAppointmentSystem\\Services\\ReportGenerator.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAA2AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-23T02:12:57.675Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-23T02:12:57.675Z"
             },
             {
               "$type": "Document",
@@ -76,57 +75,56 @@
               "RelativeToolTip": "ClinicAppointmentSystem\\Services\\FileRepository.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABIBAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-23T02:12:29.975Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-23T02:12:29.975Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 0,
               "Title": "AuditLogger.cs",
               "DocumentMoniker": "C:\\Users\\SheenaAlfornon\\source\\repos\\ClinicAppointmentSystem\\ClinicAppointmentSystem\\Services\\AuditLogger.cs",
               "RelativeDocumentMoniker": "ClinicAppointmentSystem\\Services\\AuditLogger.cs",
               "ToolTip": "C:\\Users\\SheenaAlfornon\\source\\repos\\ClinicAppointmentSystem\\ClinicAppointmentSystem\\Services\\AuditLogger.cs",
               "RelativeToolTip": "ClinicAppointmentSystem\\Services\\AuditLogger.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAACUAAAAAAAAAAAAkwEgAAABOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-23T02:12:06.388Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\SheenaAlfornon\\source\\repos\\ClinicAppointmentSystem\\ClinicAppointmentSystem\\Program.cs",
               "RelativeDocumentMoniker": "ClinicAppointmentSystem\\Program.cs",
               "ToolTip": "C:\\Users\\SheenaAlfornon\\source\\repos\\ClinicAppointmentSystem\\ClinicAppointmentSystem\\Program.cs",
               "RelativeToolTip": "ClinicAppointmentSystem\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAnAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-23T02:05:50.318Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "ValidationService.cs",
               "DocumentMoniker": "C:\\Users\\SheenaAlfornon\\source\\repos\\ClinicAppointmentSystem\\ClinicAppointmentSystem\\Services\\ValidationService.cs",
               "RelativeDocumentMoniker": "ClinicAppointmentSystem\\Services\\ValidationService.cs",
               "ToolTip": "C:\\Users\\SheenaAlfornon\\source\\repos\\ClinicAppointmentSystem\\ClinicAppointmentSystem\\Services\\ValidationService.cs",
               "RelativeToolTip": "ClinicAppointmentSystem\\Services\\ValidationService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAABiAAAAAAAAAA==",
+              "ViewState": "AgIAADIAAAAAAAAAAAAgwFUAAABUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-23T02:11:06.002Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "ClinicAppointment.cs",
               "DocumentMoniker": "C:\\Users\\SheenaAlfornon\\source\\repos\\ClinicAppointmentSystem\\ClinicAppointmentSystem\\Models\\ClinicAppointment.cs",
               "RelativeDocumentMoniker": "ClinicAppointmentSystem\\Models\\ClinicAppointment.cs",
               "ToolTip": "C:\\Users\\SheenaAlfornon\\source\\repos\\ClinicAppointmentSystem\\ClinicAppointmentSystem\\Models\\ClinicAppointment.cs",
               "RelativeToolTip": "ClinicAppointmentSystem\\Models\\ClinicAppointment.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAABxAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEkAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-23T02:10:19.307Z",
               "EditorCaption": ""

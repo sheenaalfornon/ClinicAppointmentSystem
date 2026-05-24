@@ -2,9 +2,7 @@
 
 namespace ClinicAppointmentSystem.Models
 {
-    /// <summary>
-    /// Appointment status options.
-    /// </summary>
+    // This contains the status options.
     public static class AppointmentStatus
     {
         public const string Scheduled = "Scheduled";
@@ -16,22 +14,20 @@ namespace ClinicAppointmentSystem.Models
             { Scheduled, Completed, Cancelled, NoShow };
     }
 
-    /// <summary>
-    /// Core record model for a clinic appointment.
-    /// </summary>
+    // This is the core record model for Clinic Appointment System.
     public class ClinicAppointment
     {
-        // ── Identity ──────────────────────────────────────────────────────────
+        // ── Identity
         public string RecordId { get; set; } = string.Empty;
 
-        // ── Domain Fields (≥ 4 required) ──────────────────────────────────────
+        // ── Domain Fields (≥ 4 required)
         public string PatientName { get; set; } = string.Empty;   // 1
         public string DoctorName { get; set; } = string.Empty;   // 2
         public DateTime AppointmentDate { get; set; }                  // 3
         public string Reason { get; set; } = string.Empty;   // 4
         public string Status { get; set; } = AppointmentStatus.Scheduled; // 5
 
-        // ── Audit / Lifecycle Fields ──────────────────────────────────────────
+        // ── Audit / Lifecycle Fields 
         public DateTime CreatedAt { get; set; }
         public DateTime UpdatedAt { get; set; }
         public bool IsActive { get; set; } = true;
@@ -39,12 +35,11 @@ namespace ClinicAppointmentSystem.Models
 
         // ── Helpers ───────────────────────────────────────────────────────────
 
-        /// <summary>Returns a display-friendly one-line summary.</summary>
+        // This returns a display-friendly one-line summary.
         public string ToDisplayString()
             => $"[{RecordId}] {PatientName,-22} | Dr. {DoctorName,-18} | " +
                $"{AppointmentDate:yyyy-MM-dd HH:mm} | {Status,-10} | {Reason}";
 
-        /// <summary>Pipe-delimited serialization (10 fields).</summary>
         public string Serialize()
             => string.Join("|",
                 RecordId,
@@ -58,7 +53,6 @@ namespace ClinicAppointmentSystem.Models
                 IsActive ? "1" : "0",
                 Checksum);
 
-        /// <summary>Reconstructs a record from one pipe-delimited line.</summary>
         public static ClinicAppointment? Deserialize(string line)
         {
             var p = line.Split('|');
